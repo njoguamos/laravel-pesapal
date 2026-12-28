@@ -7845,16 +7845,16 @@
         },
         {
             "name": "nunomaduro/collision",
-            "version": "v8.9.6",
+            "version": "v8.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nunomaduro/collision.git",
-                "reference": "68806f9257968f23775bee62970cb90925b79d51"
+                "reference": "53f370ed010d1f6f3efabbc7b071ad4d66815e36"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/68806f9257968f23775bee62970cb90925b79d51",
-                "reference": "68806f9257968f23775bee62970cb90925b79d51",
+                "url": "https://api.github.com/repos/nunomaduro/collision/zipball/53f370ed010d1f6f3efabbc7b071ad4d66815e36",
+                "reference": "53f370ed010d1f6f3efabbc7b071ad4d66815e36",
                 "shasum": ""
             },
             "require": {
@@ -7937,7 +7937,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-10T17:06:52+00:00"
+            "time": "2026-12-18T18:38:12+00:00"
         },
         {
             "name": "orchestra/canvas",
@@ -8137,16 +8137,16 @@
         },
         {
             "name": "orchestra/testbench",
-            "version": "v11.4.1",
+            "version": "v11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/orchestral/testbench.git",
-                "reference": "450706775f1b844bb1d6f53398513ceaf5d4dc4e"
+                "reference": "e1fef81259a375451b78947859767ff3257e73e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/orchestral/testbench/zipball/450706775f1b844bb1d6f53398513ceaf5d4dc4e",
-                "reference": "450706775f1b844bb1d6f53398513ceaf5d4dc4e",
+                "url": "https://api.github.com/repos/orchestral/testbench/zipball/e1fef81259a375451b78947859767ff3257e73e0",
+                "reference": "e1fef81259a375451b78947859767ff3257e73e0",
                 "shasum": ""
             },
             "require": {
@@ -8154,7 +8154,7 @@
                 "fakerphp/faker": "^1.23",
                 "laravel/framework": "^13.35.0",
                 "mockery/mockery": "^1.6.10",
-                "orchestra/testbench-core": "^11.7.1",
+                "orchestra/testbench-core": "^11.8.1",
                 "orchestra/workbench": "^11.3.0",
                 "php": "^8.3",
                 "phpunit/phpunit": "^11.5.50|^12.5.8|^13.0.0",
@@ -8186,22 +8186,22 @@
             ],
             "support": {
                 "issues": "https://github.com/orchestral/testbench/issues",
-                "source": "https://github.com/orchestral/testbench/tree/v11.4.1"
+                "source": "https://github.com/orchestral/testbench/tree/v11.5.1"
             },
-            "time": "2026-12-17T18:04:01+00:00"
+            "time": "2026-12-22T02:40:01+00:00"
         },
         {
             "name": "orchestra/testbench-core",
-            "version": "v11.8.0",
+            "version": "v11.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/orchestral/testbench-core.git",
-                "reference": "3677c6e00e17972ba25d7091cf1d5846296cc7a8"
+                "reference": "4c9a222eba5c52fcb08a5dcb9257bb1efdc6e49d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/orchestral/testbench-core/zipball/3677c6e00e17972ba25d7091cf1d5846296cc7a8",
-                "reference": "3677c6e00e17972ba25d7091cf1d5846296cc7a8",
+                "url": "https://api.github.com/repos/orchestral/testbench-core/zipball/4c9a222eba5c52fcb08a5dcb9257bb1efdc6e49d",
+                "reference": "4c9a222eba5c52fcb08a5dcb9257bb1efdc6e49d",
                 "shasum": ""
             },
             "require": {
@@ -8282,7 +8282,7 @@
                 "issues": "https://github.com/orchestral/testbench/issues",
                 "source": "https://github.com/orchestral/testbench-core"
             },
-            "time": "2026-12-19T10:33:12+00:00"
+            "time": "2026-12-22T02:20:53+00:00"
         },
         {
             "name": "orchestra/workbench",
@@ -9156,16 +9156,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "12.5.10",
+            "version": "12.5.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "4eb46f07d1bb05e3823d75f901a43ba003a3d21e"
+                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/4eb46f07d1bb05e3823d75f901a43ba003a3d21e",
-                "reference": "4eb46f07d1bb05e3823d75f901a43ba003a3d21e",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/b83888e09c19a07c454d8f704e065b5e86c36d4c",
+                "reference": "b83888e09c19a07c454d8f704e065b5e86c36d4c",
                 "shasum": ""
             },
             "require": {
@@ -9182,7 +9182,7 @@
                 "theseer/tokenizer": "^2.0.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^12.5.48"
+                "phpunit/phpunit": "^12.5.50"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -9220,7 +9220,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/12.5.10"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/12.5.11"
             },
             "funding": [
                 {
@@ -9236,7 +9236,7 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:45:55+00:00"
+            "time": "2026-12-25T08:18:06+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
@@ -10142,16 +10142,16 @@
         },
         {
             "name": "sebastian/global-state",
-            "version": "8.0.3",
+            "version": "8.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/global-state.git",
-                "reference": "b164d3274d6537ab462591c5755f76a8f5b1aae9"
+                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/b164d3274d6537ab462591c5755f76a8f5b1aae9",
-                "reference": "b164d3274d6537ab462591c5755f76a8f5b1aae9",
+                "url": "https://api.github.com/repos/sebastianbergmann/global-state/zipball/0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
+                "reference": "0a382ece2a977cf1b5a8af3751acc4f8aeb829fb",
                 "shasum": ""
             },
             "require": {
@@ -10161,7 +10161,7 @@
             },
             "require-dev": {
                 "ext-dom": "*",
-                "phpunit/phpunit": "^12.5.28"
+                "phpunit/phpunit": "^12.5.50"
             },
             "type": "library",
             "extra": {
@@ -10192,7 +10192,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/global-state/issues",
                 "security": "https://github.com/sebastianbergmann/global-state/security/policy",
-                "source": "https://github.com/sebastianbergmann/global-state/tree/8.0.3"
+                "source": "https://github.com/sebastianbergmann/global-state/tree/8.0.5"
             },
             "funding": [
                 {
@@ -10206,13 +10206,9 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/global-state",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-06-01T15:10:33+00:00"
+            "time": "2026-12-25T11:12:00+00:00"
         },
         {
             "name": "sebastian/lines-of-code",
@@ -10611,16 +10607,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -10629,11 +10625,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -10651,7 +10646,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -10659,7 +10654,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00"
+            "time": "2026-12-21T06:49:43+00:00"
         },
         {
             "name": "symfony/yaml",
